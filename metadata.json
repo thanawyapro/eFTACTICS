@@ -1,0 +1,6 @@
+{
+  "name": "eFTactics",
+  "description": "مرجع المدربين والخطط الفاخر لكروت eFootball القابلة للمشاركة والتداول",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
